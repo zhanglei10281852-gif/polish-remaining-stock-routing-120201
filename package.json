@@ -3,10 +3,19 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "main": "./index.mjs",
+  "bin": {
+    "polish": "./polish.mjs"
+  },
   "engines": {
     "node": "22.x"
   },
   "scripts": {
-    "test": "node --test"
-  }
+    "test": "node --test",
+    "start": "node polish.mjs report",
+    "demo": "node polish.mjs demo",
+    "report": "node polish.mjs report --json",
+    "check": "node polish.mjs check"
+  },
+  "license": "UNLICENSED"
 }

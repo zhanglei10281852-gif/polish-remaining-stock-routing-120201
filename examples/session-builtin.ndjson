@@ -1,0 +1,9 @@
+{"cmd":"event","event":["stopSeen","cmd1","m1",5]}
+{"cmd":"event","event":["loss","cmd1","m1",2,4]}
+{"cmd":"action","action":"transfer","part":"P"}
+{"cmd":"event","event":["pickup","P","rough",8]}
+{"cmd":"event","event":["loss","cmd1","m1",2,4]}
+{"cmd":"action","action":"routing","part":"P"}
+{"cmd":"action","action":"diagnose","part":"Q"}
+{"cmd":"event","event":["probe","roughQ","Q",[12,13],4]}
+{"cmd":"action","action":"recommend","part":"Q","mountId":"mQ"}

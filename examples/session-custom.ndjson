@@ -1,0 +1,11 @@
+{"cmd":"event","event":["probe","c1","R7",[16,18],2]}
+{"cmd":"action","action":"recommend","part":"R7","mountId":"mR"}
+{"cmd":"event","event":["feedAck","cmdR","mR",4,1]}
+{"cmd":"action","action":"transfer","part":"R7"}
+{"cmd":"event","event":["stopSeen","cmdR","mR",8]}
+{"cmd":"action","action":"transfer","part":"R7"}
+{"cmd":"event","event":["pickup","R7","rough",16]}
+{"cmd":"action","action":"routing","part":"R7"}
+{"cmd":"event","event":["loss","cmdR","mR",2,7]}
+{"cmd":"event","event":["loss","cmdR","mR",2,7]}
+{"cmd":"snapshot"}

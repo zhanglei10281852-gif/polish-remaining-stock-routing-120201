@@ -1,0 +1,32 @@
+{
+  "name": "teaching-factory-R7-new-spec",
+  "version": "1.0.0",
+  "private": true,
+  "parts": {
+    "R7": {
+      "stock": 20,
+      "stockMin": 14,
+      "rough": [14, 18],
+      "fine": [15, 17]
+    }
+  },
+  "mounts": {
+    "mR": {
+      "part": "R7",
+      "face": "A"
+    }
+  },
+  "history": [],
+  "operation": {
+    "attempted": 4,
+    "fineBothFaces": false,
+    "retry": 2,
+    "faceTargets": {
+      "A": [1, 4]
+    }
+  },
+  "stopProtocol": {
+    "stopDrainNeeds": "stopSeen",
+    "safeWhileRunning": false
+  }
+}
